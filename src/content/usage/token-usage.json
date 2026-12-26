@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-26",
   "records": [
     {
       "date": "2026-01-17",
@@ -1229,7 +1229,7 @@
       "date": "2026-07-09",
       "agent": "codex",
       "tokens": 88058355,
-      "cost": 53.2
+      "cost": 58.06
     },
     {
       "date": "2026-07-09",
@@ -1241,19 +1241,19 @@
       "date": "2026-07-10",
       "agent": "codex",
       "tokens": 41496016,
-      "cost": 27.76
+      "cost": 35.39
     },
     {
       "date": "2026-07-11",
       "agent": "codex",
       "tokens": 8031455,
-      "cost": 7.93
+      "cost": 10.15
     },
     {
       "date": "2026-07-12",
       "agent": "codex",
       "tokens": 74234251,
-      "cost": 42.05
+      "cost": 53.76
     },
     {
       "date": "2026-07-12",
@@ -1265,13 +1265,13 @@
       "date": "2026-07-13",
       "agent": "codex",
       "tokens": 59462915,
-      "cost": 37.24
+      "cost": 47.7
     },
     {
       "date": "2026-07-14",
       "agent": "codex",
       "tokens": 106753976,
-      "cost": 68.65
+      "cost": 87.94
     },
     {
       "date": "2026-07-14",
@@ -1283,7 +1283,7 @@
       "date": "2026-07-15",
       "agent": "codex",
       "tokens": 124051791,
-      "cost": 76.92
+      "cost": 98.31
     },
     {
       "date": "2026-07-15",
@@ -1295,7 +1295,7 @@
       "date": "2026-07-16",
       "agent": "codex",
       "tokens": 256029043,
-      "cost": 158.89
+      "cost": 203.39
     },
     {
       "date": "2026-07-16",
@@ -1307,7 +1307,7 @@
       "date": "2026-07-17",
       "agent": "codex",
       "tokens": 124934231,
-      "cost": 83.45
+      "cost": 106.93
     },
     {
       "date": "2026-07-17",
@@ -1319,7 +1319,7 @@
       "date": "2026-07-18",
       "agent": "codex",
       "tokens": 89650430,
-      "cost": 52.28
+      "cost": 66.63
     },
     {
       "date": "2026-07-18",
@@ -1331,25 +1331,25 @@
       "date": "2026-07-19",
       "agent": "codex",
       "tokens": 4822374,
-      "cost": 4.34
+      "cost": 5.65
     },
     {
       "date": "2026-07-20",
       "agent": "codex",
       "tokens": 96222871,
-      "cost": 62.95
+      "cost": 80.33
     },
     {
       "date": "2026-07-21",
       "agent": "codex",
       "tokens": 153526852,
-      "cost": 92.89
+      "cost": 119.06
     },
     {
       "date": "2026-07-22",
       "agent": "codex",
       "tokens": 120132232,
-      "cost": 71.47
+      "cost": 90.93
     },
     {
       "date": "2026-07-22",
@@ -1361,13 +1361,13 @@
       "date": "2026-07-23",
       "agent": "codex",
       "tokens": 180860431,
-      "cost": 114.95
+      "cost": 146.15
     },
     {
       "date": "2026-07-24",
       "agent": "codex",
       "tokens": 5056148,
-      "cost": 4.37
+      "cost": 5.7
     },
     {
       "date": "2026-07-24",
@@ -1379,7 +1379,7 @@
       "date": "2026-07-26",
       "agent": "codex",
       "tokens": 35170142,
-      "cost": 19.26
+      "cost": 24.14
     },
     {
       "date": "2026-07-26",
@@ -1391,13 +1391,13 @@
       "date": "2026-07-27",
       "agent": "codex",
       "tokens": 79991313,
-      "cost": 56.32
+      "cost": 72.32
     },
     {
       "date": "2026-07-28",
       "agent": "codex",
       "tokens": 52996409,
-      "cost": 39.17
+      "cost": 50.21
     },
     {
       "date": "2026-07-28",
@@ -1415,13 +1415,13 @@
       "date": "2026-07-29",
       "agent": "codex",
       "tokens": 72617721,
-      "cost": 39.95
+      "cost": 49.46
     },
     {
       "date": "2026-07-30",
       "agent": "codex",
       "tokens": 90549361,
-      "cost": 52.43
+      "cost": 67.1
     },
     {
       "date": "2026-07-30",
@@ -1433,7 +1433,7 @@
       "date": "2026-07-31",
       "agent": "codex",
       "tokens": 85465866,
-      "cost": 51.59
+      "cost": 65.88
     },
     {
       "date": "2026-07-31",
@@ -1445,13 +1445,13 @@
       "date": "2026-08-01",
       "agent": "codex",
       "tokens": 95658937,
-      "cost": 51.62
+      "cost": 65.92
     },
     {
       "date": "2026-08-02",
       "agent": "codex",
       "tokens": 246037183,
-      "cost": 162.96
+      "cost": 207.99
     },
     {
       "date": "2026-08-02",
@@ -1463,7 +1463,7 @@
       "date": "2026-08-03",
       "agent": "codex",
       "tokens": 43765055,
-      "cost": 26.66
+      "cost": 34.04
     },
     {
       "date": "2026-08-04",
@@ -1475,7 +1475,7 @@
       "date": "2026-08-04",
       "agent": "codex",
       "tokens": 277180698,
-      "cost": 185.84
+      "cost": 235.63
     },
     {
       "date": "2026-08-04",
@@ -1493,7 +1493,7 @@
       "date": "2026-08-05",
       "agent": "codex",
       "tokens": 16940093,
-      "cost": 9.48
+      "cost": 12.03
     },
     {
       "date": "2026-08-05",
@@ -1511,7 +1511,7 @@
       "date": "2026-08-06",
       "agent": "codex",
       "tokens": 52301611,
-      "cost": 11.38
+      "cost": 14.09
     },
     {
       "date": "2026-08-06",
@@ -1541,13 +1541,13 @@
       "date": "2026-08-08",
       "agent": "codex",
       "tokens": 297508031,
-      "cost": 164.08
+      "cost": 209.79
     },
     {
       "date": "2026-08-09",
       "agent": "codex",
       "tokens": 586889805,
-      "cost": 315.8
+      "cost": 404.03
     },
     {
       "date": "2026-08-10",
@@ -1559,7 +1559,7 @@
       "date": "2026-08-10",
       "agent": "codex",
       "tokens": 112724106,
-      "cost": 54.69
+      "cost": 70.07
     },
     {
       "date": "2026-08-11",
@@ -1571,7 +1571,7 @@
       "date": "2026-08-11",
       "agent": "codex",
       "tokens": 125545598,
-      "cost": 49.88
+      "cost": 63.37
     },
     {
       "date": "2026-08-12",
@@ -1583,19 +1583,19 @@
       "date": "2026-08-12",
       "agent": "codex",
       "tokens": 289912364,
-      "cost": 155.74
+      "cost": 198.72
     },
     {
       "date": "2026-08-13",
       "agent": "codex",
       "tokens": 119987274,
-      "cost": 63.2
+      "cost": 80.79
     },
     {
       "date": "2026-08-14",
       "agent": "codex",
       "tokens": 305800971,
-      "cost": 156.75
+      "cost": 199.98
     },
     {
       "date": "2026-08-14",
@@ -1613,7 +1613,7 @@
       "date": "2026-08-15",
       "agent": "codex",
       "tokens": 14935085,
-      "cost": 7.39
+      "cost": 9.47
     },
     {
       "date": "2026-08-16",
@@ -1625,7 +1625,7 @@
       "date": "2026-08-16",
       "agent": "codex",
       "tokens": 144404971,
-      "cost": 80.19
+      "cost": 102.63
     },
     {
       "date": "2026-08-17",
@@ -1637,13 +1637,13 @@
       "date": "2026-08-17",
       "agent": "codex",
       "tokens": 91412400,
-      "cost": 53.27
+      "cost": 68.12
     },
     {
       "date": "2026-08-18",
       "agent": "codex",
       "tokens": 172868987,
-      "cost": 100.95
+      "cost": 129.72
     },
     {
       "date": "2026-08-19",
@@ -1655,7 +1655,7 @@
       "date": "2026-08-19",
       "agent": "codex",
       "tokens": 112809180,
-      "cost": 47.51
+      "cost": 60.96
     },
     {
       "date": "2026-08-19",
@@ -1673,7 +1673,7 @@
       "date": "2026-08-20",
       "agent": "codex",
       "tokens": 393981390,
-      "cost": 220.01
+      "cost": 281.63
     },
     {
       "date": "2026-08-20",
@@ -1691,7 +1691,7 @@
       "date": "2026-08-21",
       "agent": "codex",
       "tokens": 211111718,
-      "cost": 111.41
+      "cost": 142.11
     },
     {
       "date": "2026-08-21",
@@ -1703,7 +1703,7 @@
       "date": "2026-08-22",
       "agent": "codex",
       "tokens": 159770815,
-      "cost": 78.08
+      "cost": 99.92
     },
     {
       "date": "2026-08-23",
@@ -1715,7 +1715,7 @@
       "date": "2026-08-23",
       "agent": "codex",
       "tokens": 87992311,
-      "cost": 47.27
+      "cost": 60.27
     },
     {
       "date": "2026-08-24",
@@ -1727,7 +1727,7 @@
       "date": "2026-08-24",
       "agent": "codex",
       "tokens": 2960487,
-      "cost": 2.4
+      "cost": 3.05
     },
     {
       "date": "2026-08-25",
@@ -1739,7 +1739,7 @@
       "date": "2026-08-25",
       "agent": "codex",
       "tokens": 906836416,
-      "cost": 510.69
+      "cost": 655.33
     },
     {
       "date": "2026-08-26",
@@ -1751,7 +1751,7 @@
       "date": "2026-08-26",
       "agent": "codex",
       "tokens": 834804255,
-      "cost": 454.34
+      "cost": 578.95
     },
     {
       "date": "2026-08-26",
@@ -1769,7 +1769,7 @@
       "date": "2026-08-27",
       "agent": "codex",
       "tokens": 533131795,
-      "cost": 274.5
+      "cost": 349.5
     },
     {
       "date": "2026-08-27",
@@ -1781,7 +1781,7 @@
       "date": "2026-08-28",
       "agent": "codex",
       "tokens": 140895025,
-      "cost": 72.94
+      "cost": 93.49
     },
     {
       "date": "2026-08-29",
@@ -1793,7 +1793,7 @@
       "date": "2026-08-29",
       "agent": "codex",
       "tokens": 214983613,
-      "cost": 119.89
+      "cost": 153.16
     },
     {
       "date": "2026-08-30",
@@ -1805,7 +1805,7 @@
       "date": "2026-08-30",
       "agent": "codex",
       "tokens": 25501195,
-      "cost": 16
+      "cost": 20.38
     },
     {
       "date": "2026-08-31",
@@ -1817,13 +1817,13 @@
       "date": "2026-08-31",
       "agent": "codex",
       "tokens": 94479494,
-      "cost": 57.05
+      "cost": 73.3
     },
     {
       "date": "2026-09-01",
       "agent": "codex",
       "tokens": 16451622,
-      "cost": 8.76
+      "cost": 11.21
     },
     {
       "date": "2026-09-02",
@@ -1835,7 +1835,7 @@
       "date": "2026-09-02",
       "agent": "codex",
       "tokens": 53457460,
-      "cost": 29.92
+      "cost": 38.48
     },
     {
       "date": "2026-09-03",
@@ -1847,7 +1847,7 @@
       "date": "2026-09-03",
       "agent": "codex",
       "tokens": 66668281,
-      "cost": 35.63
+      "cost": 45.54
     },
     {
       "date": "2026-09-04",
@@ -1859,7 +1859,7 @@
       "date": "2026-09-04",
       "agent": "codex",
       "tokens": 100595894,
-      "cost": 125.53
+      "cost": 128.11
     },
     {
       "date": "2026-09-05",
@@ -1871,7 +1871,7 @@
       "date": "2026-09-05",
       "agent": "codex",
       "tokens": 209068902,
-      "cost": 278.73
+      "cost": 279.37
     },
     {
       "date": "2026-09-06",
@@ -1883,7 +1883,7 @@
       "date": "2026-09-06",
       "agent": "codex",
       "tokens": 196747160,
-      "cost": 233.53
+      "cost": 233.58
     },
     {
       "date": "2026-09-07",
@@ -1895,7 +1895,7 @@
       "date": "2026-09-07",
       "agent": "codex",
       "tokens": 247075389,
-      "cost": 218.5
+      "cost": 245.01
     },
     {
       "date": "2026-09-07",
@@ -1913,7 +1913,7 @@
       "date": "2026-09-08",
       "agent": "codex",
       "tokens": 46047671,
-      "cost": 41.82
+      "cost": 46.85
     },
     {
       "date": "2026-09-09",
@@ -1949,13 +1949,13 @@
       "date": "2026-09-11",
       "agent": "codex",
       "tokens": 164687745,
-      "cost": 200.7
+      "cost": 201.14
     },
     {
       "date": "2026-09-12",
       "agent": "codex",
       "tokens": 235290307,
-      "cost": 279.39
+      "cost": 280.04
     },
     {
       "date": "2026-09-13",
@@ -2554,8 +2554,8 @@
     {
       "date": "2026-11-06",
       "agent": "claude",
-      "tokens": 1548366522,
-      "cost": 506.56
+      "tokens": 1548842376,
+      "cost": 506.68
     },
     {
       "date": "2026-11-06",
@@ -2673,9 +2673,411 @@
     },
     {
       "date": "2026-11-21",
+      "agent": "antigravity",
+      "tokens": 58292984,
+      "cost": 19.91
+    },
+    {
+      "date": "2026-11-21",
       "agent": "claude",
-      "tokens": 127204738,
-      "cost": 56.2
+      "tokens": 135529064,
+      "cost": 62.85
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "antigravity",
+      "tokens": 10375080,
+      "cost": 10.15
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "claude",
+      "tokens": 132378024,
+      "cost": 80.59
+    },
+    {
+      "date": "2026-11-22",
+      "agent": "opencode",
+      "tokens": 66875,
+      "cost": 0
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "antigravity",
+      "tokens": 8266750,
+      "cost": 6.98
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "claude",
+      "tokens": 557062202,
+      "cost": 189.45
+    },
+    {
+      "date": "2026-11-23",
+      "agent": "opencode",
+      "tokens": 10680864,
+      "cost": 0
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "antigravity",
+      "tokens": 43329159,
+      "cost": 36.71
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "claude",
+      "tokens": 372481271,
+      "cost": 157.66
+    },
+    {
+      "date": "2026-11-24",
+      "agent": "opencode",
+      "tokens": 55142501,
+      "cost": 0
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "claude",
+      "tokens": 525548711,
+      "cost": 183.87
+    },
+    {
+      "date": "2026-11-25",
+      "agent": "opencode",
+      "tokens": 16222542,
+      "cost": 0
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "claude",
+      "tokens": 266741918,
+      "cost": 84.61
+    },
+    {
+      "date": "2026-11-26",
+      "agent": "opencode",
+      "tokens": 18737444,
+      "cost": 0
+    },
+    {
+      "date": "2026-11-27",
+      "agent": "claude",
+      "tokens": 101939455,
+      "cost": 53.13
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "antigravity",
+      "tokens": 2347129,
+      "cost": 2.3
+    },
+    {
+      "date": "2026-11-28",
+      "agent": "claude",
+      "tokens": 77651144,
+      "cost": 40.04
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "antigravity",
+      "tokens": 30329,
+      "cost": 0.07
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "claude",
+      "tokens": 801835527,
+      "cost": 291.04
+    },
+    {
+      "date": "2026-11-29",
+      "agent": "opencode",
+      "tokens": 20698238,
+      "cost": 0
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "antigravity",
+      "tokens": 4492100,
+      "cost": 2.87
+    },
+    {
+      "date": "2026-11-30",
+      "agent": "claude",
+      "tokens": 278002071,
+      "cost": 87.15
+    },
+    {
+      "date": "2026-12-01",
+      "agent": "claude",
+      "tokens": 139748137,
+      "cost": 63.35
+    },
+    {
+      "date": "2026-12-02",
+      "agent": "claude",
+      "tokens": 329325073,
+      "cost": 107.53
+    },
+    {
+      "date": "2026-12-03",
+      "agent": "claude",
+      "tokens": 157000240,
+      "cost": 74.85
+    },
+    {
+      "date": "2026-12-04",
+      "agent": "claude",
+      "tokens": 736214,
+      "cost": 1.22
+    },
+    {
+      "date": "2026-12-06",
+      "agent": "claude",
+      "tokens": 4037273,
+      "cost": 3.28
+    },
+    {
+      "date": "2026-12-06",
+      "agent": "opencode",
+      "tokens": 16144929,
+      "cost": 0
+    },
+    {
+      "date": "2026-12-07",
+      "agent": "claude",
+      "tokens": 285445385,
+      "cost": 118.61
+    },
+    {
+      "date": "2026-12-08",
+      "agent": "claude",
+      "tokens": 4474658,
+      "cost": 1.89
+    },
+    {
+      "date": "2026-12-08",
+      "agent": "codex",
+      "tokens": 25590,
+      "cost": 0.01
+    },
+    {
+      "date": "2026-12-09",
+      "agent": "claude",
+      "tokens": 392164889,
+      "cost": 175.56
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "antigravity",
+      "tokens": 8927129,
+      "cost": 5.37
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "claude",
+      "tokens": 933985716,
+      "cost": 436.26
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "codex",
+      "tokens": 10341,
+      "cost": 0
+    },
+    {
+      "date": "2026-12-10",
+      "agent": "opencode",
+      "tokens": 16248098,
+      "cost": 0
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "claude",
+      "tokens": 344529589,
+      "cost": 185
+    },
+    {
+      "date": "2026-12-11",
+      "agent": "codex",
+      "tokens": 43877258,
+      "cost": 12.72
+    },
+    {
+      "date": "2026-12-12",
+      "agent": "claude",
+      "tokens": 1074533212,
+      "cost": 562.04
+    },
+    {
+      "date": "2026-12-12",
+      "agent": "codex",
+      "tokens": 82665618,
+      "cost": 39.69
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "claude",
+      "tokens": 980569315,
+      "cost": 433.22
+    },
+    {
+      "date": "2026-12-13",
+      "agent": "codex",
+      "tokens": 18656449,
+      "cost": 14.82
+    },
+    {
+      "date": "2026-12-14",
+      "agent": "claude",
+      "tokens": 333138161,
+      "cost": 171.29
+    },
+    {
+      "date": "2026-12-14",
+      "agent": "codex",
+      "tokens": 180079,
+      "cost": 0.16
+    },
+    {
+      "date": "2026-12-15",
+      "agent": "claude",
+      "tokens": 18625138,
+      "cost": 13.4
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "antigravity",
+      "tokens": 2141941,
+      "cost": 3
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "claude",
+      "tokens": 1282164656,
+      "cost": 426.15
+    },
+    {
+      "date": "2026-12-16",
+      "agent": "codex",
+      "tokens": 25809731,
+      "cost": 15.04
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "claude",
+      "tokens": 256722839,
+      "cost": 115.49
+    },
+    {
+      "date": "2026-12-17",
+      "agent": "codex",
+      "tokens": 57382763,
+      "cost": 32.52
+    },
+    {
+      "date": "2026-12-18",
+      "agent": "claude",
+      "tokens": 233959887,
+      "cost": 103.94
+    },
+    {
+      "date": "2026-12-18",
+      "agent": "codex",
+      "tokens": 13074363,
+      "cost": 8.53
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "claude",
+      "tokens": 171821085,
+      "cost": 66.14
+    },
+    {
+      "date": "2026-12-19",
+      "agent": "codex",
+      "tokens": 5096567,
+      "cost": 3.34
+    },
+    {
+      "date": "2026-12-20",
+      "agent": "claude",
+      "tokens": 162996255,
+      "cost": 81.13
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "claude",
+      "tokens": 247430366,
+      "cost": 117.6
+    },
+    {
+      "date": "2026-12-21",
+      "agent": "codex",
+      "tokens": 35374661,
+      "cost": 19.31
+    },
+    {
+      "date": "2026-12-22",
+      "agent": "claude",
+      "tokens": 117908396,
+      "cost": 58.28
+    },
+    {
+      "date": "2026-12-22",
+      "agent": "codex",
+      "tokens": 7777909,
+      "cost": 6.03
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "claude",
+      "tokens": 660125143,
+      "cost": 489.32
+    },
+    {
+      "date": "2026-12-23",
+      "agent": "codex",
+      "tokens": 14185886,
+      "cost": 9.74
+    },
+    {
+      "date": "2026-12-24",
+      "agent": "claude",
+      "tokens": 791650687,
+      "cost": 604.79
+    },
+    {
+      "date": "2026-12-25",
+      "agent": "antigravity",
+      "tokens": 4951516,
+      "cost": 2.26
+    },
+    {
+      "date": "2026-12-25",
+      "agent": "claude",
+      "tokens": 1500145061,
+      "cost": 999.01
+    },
+    {
+      "date": "2026-12-25",
+      "agent": "codex",
+      "tokens": 28305373,
+      "cost": 17.34
+    },
+    {
+      "date": "2026-12-26",
+      "agent": "antigravity",
+      "tokens": 19210737,
+      "cost": 13.57
+    },
+    {
+      "date": "2026-12-26",
+      "agent": "claude",
+      "tokens": 754219295,
+      "cost": 572.81
     }
   ]
 }
